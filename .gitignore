@@ -1,0 +1,13 @@
+/outputs/
+/work/
+
+# Archivos locales de sistema y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Cachés y bytecode de Python
+__pycache__/
+*.py[cod]
+

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Publicar app con seguridad"
+  short_description: "Decide qué construir y si está listo para publicar"
+  default_prompt: "Usa $publicar-app-con-seguridad para guiarme antes de construir o publicar mi aplicación."
+
+policy:
+  allow_implicit_invocation: true
